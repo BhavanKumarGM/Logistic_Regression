@@ -1,86 +1,50 @@
-# Logistic Regression
+Here is the complete README.md in proper GitHub markdown format.
+Copy everything below into your README.md file.
 
-## Overview
+# 📌 Logistic Regression Text Classification
 
-This project implements **Logistic Regression** for binary classification.
+A simple implementation of Logistic Regression for binary text classification using TF-IDF and scikit-learn.
 
-It predicts whether an input belongs to class `0` or `1`.
+This project demonstrates:
 
-Examples:
-- Spam / Not Spam  
-- Pass / Fail  
-- Yes / No  
-
----
-
-## How It Works
-
-1. Input features (X) are taken.
-2. Features are multiplied by weights (w).
-3. A bias (b) is added.
-4. The result is passed through the **sigmoid function**.
-5. The output is a probability between 0 and 1.
-
-If probability ≥ 0.5 → Class 1  
-If probability < 0.5 → Class 0  
+- Text vectorization using TF-IDF
+- Training a Logistic Regression classifier
+- Evaluating model performance
+- Making predictions on new input text
 
 ---
 
-## Mathematical Formula
+## 🚀 Overview
 
-Linear equation:
+This project builds a binary classifier that predicts whether a given text message is:
 
-z = wX + b
+- `1` → Spam  
+- `0` → Not Spam  
 
+Pipeline:
 
-Sigmoid function:
-
-σ(z) = 1 / (1 + e^-z)
-
-
-Loss function used:
-
-Binary Cross Entropy
+Text → TF-IDF Vectorization → Logistic Regression → Prediction
 
 ---
 
-## Features
+## 📂 Project Structure
 
-- Sigmoid implementation
-- Binary cross-entropy loss
-- Gradient descent optimization
-- Weight and bias updates
-- Prediction function
+
+
+Logistic_Regression/
+│
+├── ModelTraining.py
+├── README.md
+
 
 ---
 
-## How to Run
+## ⚙️ Requirements
 
-Clone the repository:
+- Python 3.8+
+- scikit-learn
 
-git clone https://github.com/your-username/Logistic_Regression.git
-cd Logistic_Regression
+Install dependencies:
 
-
-Run the training script:
-
-python train.py
-
-
-You should see the loss decreasing during training.
-
----
-
-## Purpose
-
-This project helps in understanding:
-
-- How logistic regression works internally
-- How gradients are calculated
-- How optimization improves the model
-
----
-
-## License
-
-MIT License
+```bash
+pip install scikit-learn
