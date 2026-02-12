@@ -46,5 +46,78 @@ Logistic_Regression/
 
 Install dependencies:
 
-```bash
+
 pip install scikit-learn
+
+▶️ How to Run
+
+Navigate to the project directory:
+
+cd Logistic_Regression
+
+
+Run the script:
+
+python ModelTraining.py
+
+
+The script will:
+
+Train the model
+
+Print accuracy
+
+Display confusion matrix
+
+Show classification report
+
+Predict a custom input example
+
+🧠 Model Details
+
+Vectorizer: TF-IDF
+
+Classifier: Logistic Regression
+
+Loss Function: Log Loss (Binary Cross Entropy)
+
+Optimization: Gradient-based solver (liblinear / lbfgs)
+
+📊 Example Output
+Accuracy: 1.0
+
+Confusion Matrix:
+[[30  0]
+ [ 0 30]]
+
+Classification Report:
+              precision    recall  f1-score   support
+...
+
+🔍 Example Prediction
+
+Input:
+
+"free lottery prize"
+
+
+Output:
+
+Custom Prediction: [1]
+Probability: [[0.02 0.98]]
+
+⚠️ Important Notes
+
+This project uses a synthetic dataset for demonstration purposes.
+
+100% accuracy on small toy datasets does NOT guarantee real-world performance.
+
+Real-world applications require:
+
+Large datasets
+
+Cross-validation
+
+Proper preprocessing
+
+Handling class imbalance
